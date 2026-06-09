@@ -1,0 +1,6 @@
+{
+  "name": "English Maze Quest",
+  "description": "A retro-gothic horror English vocabulary and grammar learning adventure game. Navigate dangerous mazes, dodge terrifying monsters, and solve language quests to escape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
